@@ -1,0 +1,178 @@
+:root {
+  --main-bg-color: #111213;
+  --main-bg-inset: #141517;
+  --main-bg-frame: #333436;
+  --main-bg-main:  #494a4c;
+
+}
+
+/* ================================================================================
+/* fonts
+ */
+p, a, .font-body {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+}
+
+
+h1, h2, h3, h4, h5, h6, ul li a, .font-heading {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* ================================================================================
+ * sticky footer
+ */
+body {
+  min-height:100dvh;
+  display: flex;
+  flex-direction: column;
+  main {
+    flex: 1;
+  }
+}
+
+/* ================================================================================
+ * main page width
+ */
+main {
+  display: flex;
+  flex-direction: row;
+
+  article {
+    margin: 0 auto;
+    flex-grow: 1;
+    grow: 1;
+    min-width: 60dvw;
+    max-width: 80dvw;
+    section {
+      height:100%;
+      margin: 0 auto;
+      max-width: 80dvw;
+      padding: 4dvh 4dvw;
+    }
+  }
+}
+
+
+/* ================================================================================
+ * 3 column footer
+ */
+footer {
+  border-top: 1px solid var(--main-bg-frame);
+  margin-top: auto;
+}
+
+/* ================================================================================
+ * colours
+ */
+mark {
+  background: #000;
+  color: #999;
+  font-weight: bold;
+  border-bottom: 8px solid #900;
+}
+
+html {
+  background: linear-gradient(#000, #311213);
+  header {
+    background: var(--main-bg-inset);
+    border-bottom: 1px solid var(--main-bg-frame);
+  }
+}
+
+main {
+  color: transparent;
+}
+
+article {
+  border:0px solid #111;
+  filter: drop-shadow(5px 5px 4px rgba(0,0,0,0.7));
+  /* background: #3c3836; */
+  background: #ebdbb2;
+}
+
+section {
+  /* background: #1d2021; */
+  background: #fbf1c7;
+}
+
+footer {
+  background: #000;
+}
+
+/* ================================================================================
+ * nav
+ */
+nav {
+  background: #000;
+  ul {
+    li {
+      a {
+        text-decoration: none
+        color: white;
+      }
+    };
+    li:hover, li:visited, li:active, li:link {
+      background: red;
+      a {
+        color: black;
+        text-decoration: none
+      }
+    };
+  }
+}
+
+/*
+ * footer
+ */
+footer * {
+  text-align: center;
+}
+
+/* ================================================================================
+ * whitespace
+ */
+
+html, body, main, nav, nav *, article, footer, footer * {
+  margin: 0;
+  padding: 0;
+}
+
+
+html {
+  body {
+    main {
+      display: flex;
+      nav {
+        margin: 0 4dvw;
+        ul {
+          li a {
+            padding: 2dvw 3dvw;
+          }
+        }
+      }
+      article {
+        width: 60vw;
+        padding: 4dvw;
+        h1 {
+          line-height: 1.4em;
+        }
+        section {
+          padding: 3dvh 4dvw;
+        }
+      }
+      footer p {
+        font-size: smaller;
+      }
+    }
+  }
+}

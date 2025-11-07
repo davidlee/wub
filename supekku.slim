@@ -1,0 +1,46 @@
+doctype 5
+head
+  title Supekku
+  meta charset="utf-8"
+  meta name="viewport" content="width=device-width, initial-scale=1"
+  meta name="color-scheme" content="light dark"
+  link rel="stylesheet" href="css/pico.min.css"
+  //
+  // js
+  script [defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"]
+  //
+  // webfont
+  link rel="preconnect" href="https://fonts.googleapis.com"
+  link [rel="preconnect" href="https://fonts.gstatic.com" crossorigin]
+  link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet"
+  //
+  // css
+  link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.orange.min.css"
+  link rel="stylesheet" href="styles.css"
+body
+  header
+  nav
+    ul
+      li
+        a.contrast href="#" home
+      li
+        a.contrast href="#" about
+      li
+        a.contrast href="#" github
+
+  main.container-fluid
+    article
+      section
+        h1
+          mark spec-driver
+          |<> is a toolkit for
+          mark specification-driven development
+        p
+          |> spec-driver is a specification-driven development tool.
+          |> it is super nice.
+
+  footer
+    div David Lee - ⓒ 2025
+
+
+
